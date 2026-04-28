@@ -1,0 +1,134 @@
+$rightdiv-color: rgba(185, 86, 86, 0.425);
+$leftdiv-color: white;
+$text-color: rgb(240, 173, 86);
+$price: rgb(94, 164, 221);
+
+.left {
+    background-color: $leftdiv-color;
+    width: 70%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.right {
+    background-color: $rightdiv-color;
+    position: relative;
+    height: 100vh;
+    width: 30%;
+}
+
+.homepage {
+
+    display: flex;
+    justify-content: space-around;
+    width: 100vw;
+}
+
+.img {
+    position: absolute;
+    height: 50vh;
+    width: 35vw;
+border-radius: 5px;
+    right: 10%;
+    top: 200px
+}
+
+.header {
+    font-weight: bolder;
+    font-size: 5rem;
+
+}
+
+p {
+    color: grey;
+}
+
+.greet {
+    font-size: smaller;
+    color: $text-color;
+    display: flex;
+
+}
+
+.button {
+    border: solid 2px $text-color;
+
+}
+
+.navbutton {
+
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+    background-color: $rightdiv-color;
+  width:29.45%
+
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navicon {
+    width: 50vw;
+    text-decoration: solid;
+    font-weight: bold;
+    padding-left: 5%;
+    display: flex;
+    
+    font-size: x-large;
+}
+
+.cursor {
+    cursor: pointer;
+}
+
+.menu-search {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px;
+}
+
+.price {
+    color: $price;
+}
+
+
+
+.food-card {
+
+    transition: transform .5s;
+
+    margin: 0 auto;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px, rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px, rgba(0, 0, 0, 0.07) 0px 16px 16px;
+    border-radius: 10px;
+    padding: 5%;
+    cursor: pointer;
+
+}
+
+.food-card:hover {
+    -ms-transform: scale(0.5);
+
+    -webkit-transform: scale(1.5);
+ 
+    transform: scale(1.08);
+}
+
+.detailsbtn {
+    color: aliceblue;
+}
+
+.container-div {
+    width: 100vw ;
+    height: 100vh ;
+    display: flex ;
+    justify-content: center ;
+    align-items: center ;
+}

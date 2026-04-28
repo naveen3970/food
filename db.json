@@ -1,0 +1,114 @@
+
+{
+  "food": [
+  {
+    "name": "Pizza Margherita",
+    "description": "Classic Italian pizza with fresh tomato sauce, mozzarella, and basil.",
+    "price": 12,
+    "category": "Pizza",
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400",
+    "rating": 4.5,
+    "ingredients": ["Tomato Sauce", "Mozzarella", "Basil", "Olive Oil"]
+  },
+  {
+    "name": "Pepperoni Pizza",
+    "description": "Loaded with pepperoni slices and melted cheese on a crispy crust.",
+    "price": 14,
+    "category": "Pizza",
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400",
+    "rating": 4.5,
+    "ingredients": ["Tomato Sauce", "Mozzarella", "Basil", "Pepperoni"]
+  },
+ 
+  {
+    "name": "BBQ Chicken Pizza",
+    "description": "Smoky BBQ sauce with grilled chicken, red onions, and cheddar.",
+    "price": 15,
+    "category": "Pizza",
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400",
+    "rating": 4.6,
+    "ingredients": ["BBQ Sauce", "Chicken", "Red Onion", "Cheddar"]
+  },
+  {
+    "name": "Classic Burger",
+    "description": "Juicy beef patty with lettuce, tomato, pickles, and special sauce.",
+    "price": 10,
+    "category": "Burger",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+    "rating": 4.4,
+    "ingredients": ["Beef Patty", "Lettuce", "Tomato", "Pickles", "Special Sauce"]
+  },
+  {
+    "name": "Cheese Burger",
+    "description": "Double cheese burger with caramelized onions and mustard.",
+    "price": 12,
+    "category": "Burger",
+    "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400",
+    "rating": 4.5,
+    "ingredients": ["Beef Patty", "Double Cheese", "Caramelized Onion", "Mustard"]
+  },
+  {
+    "name": "Veggie Burger",
+    "description": "Plant-based patty with avocado, sprouts, and chipotle mayo.",
+    "price": 11,
+    "category": "Burger",
+    "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?w=400",
+    "rating": 4.2,
+    "ingredients": ["Veggie Patty", "Avocado", "Sprouts", "Chipotle Mayo"]
+  },
+  {
+    "name": "Chocolate Lava Cake",
+    "description": "Warm chocolate cake with a gooey molten center, served with vanilla ice cream.",
+    "price": 7,
+    "category": "Dessert",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400",
+    "rating": 4.8,
+    "ingredients": ["Dark Chocolate", "Butter", "Eggs", "Flour", "Vanilla Ice Cream"]
+  },
+  {
+    "name": "Tiramisu",
+    "description": "Classic Italian dessert with espresso-soaked ladyfingers and mascarpone cream.",
+    "price": 8,
+    "category": "Dessert",
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400",
+    "rating": 4.7,
+    "ingredients": ["Mascarpone", "Espresso", "Ladyfingers", "Cocoa Powder"]
+  },
+  {
+    "name": "Fresh Lemonade",
+    "description": "Freshly squeezed lemonade with mint and a hint of ginger.",
+    "price": 4,
+    "category": "Drinks",
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=400",
+    "rating": 4.3,
+    "ingredients": ["Lemon", "Mint", "Ginger", "Sugar", "Water"]
+  },
+  {
+    "name": "Mango Smoothie",
+    "description": "Thick and creamy mango smoothie blended with yogurt and honey.",
+    "price": 5,
+    "category": "Drinks",
+    "image": "https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=400",
+    "rating": 4.6,
+    "ingredients": ["Mango", "Yogurt", "Honey", "Milk"]
+  },
+  {
+    "name": "Spaghetti Carbonara",
+    "description": "Creamy pasta with pancetta, egg yolk, parmesan, and black pepper.",
+    "price": 13,
+    "category": "Italian",
+    "image": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400",
+    "rating": 4.5,
+    "ingredients": ["Spaghetti", "Pancetta", "Egg Yolk", "Parmesan", "Black Pepper"]
+  },
+  {
+    "name": "Chicken Tikka Masala",
+    "description": "Tender chicken in a rich, spiced tomato-cream sauce served with naan.",
+    "price": 14,
+    "category": "Indian",
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400",
+    "rating": 4.7,
+    "ingredients": ["Chicken", "Tomato", "Cream", "Garam Masala", "Ginger", "Garlic"]
+  }
+]
+}
